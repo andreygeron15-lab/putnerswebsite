@@ -1,0 +1,93 @@
+@media (max-width: 768px) {
+
+    .container {
+        flex-direction: column;
+        height: auto;
+        min-height: 100vh;
+    }
+
+    .sidebar {
+        width: 100%;
+        padding: 25px 20px 30px;
+    }
+
+    .back-btn {
+        position: static;
+        margin-bottom: 20px;
+        display: inline-block;
+    }
+
+    .logo-area {
+        margin-top: 20px;
+    }
+
+    .paw-logo {
+        width: 100px;
+    }
+
+    .brand {
+        font-size: 18px;
+    }
+
+    .content {
+        padding: 30px 20px;
+    }
+
+    .content h1 {
+        font-size: 24px;
+        margin-bottom: 25px;
+    }
+
+    .details .row {
+        margin-bottom: 12px;
+    }
+
+    .details img {
+        width: 24px;
+        margin-right: 12px;
+    }
+
+    .details p {
+        font-size: 18px;
+    }
+
+    .description {
+        width: 100%;
+        font-size: 16px;
+        margin-top: 25px;
+    }
+
+    .download-btn {
+        font-size: 16px;
+        padding: 12px 40px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .paw-logo {
+        width: 85px;
+    }
+
+    .brand {
+        font-size: 16px;
+    }
+
+    .content h1 {
+        font-size: 22px;
+    }
+
+    .details p {
+        font-size: 16px;
+    }
+
+    .description {
+        font-size: 15px;
+        line-height: 1.6;
+    }
+
+    .download-btn {
+        width: 100%;
+        padding: 12px 0;
+    }
+}
